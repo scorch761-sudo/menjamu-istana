@@ -1,0 +1,164 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#100d20">
+<title>Menjamu Istana</title>
+<style>
+:root {
+  --bg: #100d20;
+  --panel: #1b1730;
+  --purple: #8064c9;
+  --silver: #d5d0e4;
+  --muted: #aaa4bb;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: #f7f4ff;
+  font-family: Arial, sans-serif;
+}
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 6%;
+  border-bottom: 1px solid #302a48;
+}
+.logo {
+  font-size: 21px;
+  font-weight: bold;
+  color: var(--silver);
+}
+nav a {
+  color: #ddd7ed;
+  text-decoration: none;
+  margin-left: 18px;
+  font-size: 14px;
+}
+.hero {
+  padding: 75px 7%;
+  text-align: center;
+  background: linear-gradient(135deg,#21163c,#11182e,#100d20);
+}
+.hero h1 {
+  font-size: clamp(32px,7vw,58px);
+  margin: 0 0 16px;
+}
+.hero h1 span { color: #b6a0ed; }
+.hero p {
+  color: var(--muted);
+  line-height: 1.7;
+  max-width: 550px;
+  margin: auto;
+}
+.section {
+  padding: 35px 7%;
+}
+.section h2 { color: var(--silver); }
+.empty {
+  background: var(--panel);
+  border: 1px solid #38304e;
+  border-radius: 14px;
+  padding: 40px 20px;
+  text-align: center;
+  color: var(--muted);
+  line-height: 1.8;
+}
+.actions {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-top: 25px;
+}
+.btn {
+  display: inline-block;
+  padding: 12px 22px;
+  border-radius: 8px;
+  background: var(--purple);
+  color: white;
+  text-decoration: none;
+  border: 0;
+  font-weight: bold;
+}
+.btn.secondary {
+  background: transparent;
+  border: 1px solid #8071a8;
+}
+footer {
+  border-top: 1px solid #302a48;
+  text-align: center;
+  padding: 25px;
+  color: var(--muted);
+  font-size: 13px;
+}
+@media(max-width:600px) {
+  header { padding: 15px 5%; }
+  .logo { font-size: 17px; }
+  nav a { margin-left: 8px; font-size: 12px; }
+  .hero { padding: 65px 6%; }
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="logo">✦ Menjamu Istana</div>
+  <nav>
+    <a href="#beranda">Beranda</a>
+    <a href="#komik">Komik</a>
+    <a href="#kreator">Kreator</a>
+  </nav>
+</header>
+
+<main>
+  <section class="hero" id="beranda">
+    <h1>Dunia Cerita <span>Tanpa Batas</span></h1>
+    <p>
+      Temukan kisah yang kamu sukai.
+      Baca karya para kreator dan terbitkan
+      ceritamu sendiri di Menjamu Istana.
+    </p>
+    <div class="actions">
+      <a class="btn" href="#komik">Jelajahi Komik</a>
+      <a class="btn secondary" href="#kreator">Jadi Kreator</a>
+    </div>
+  </section>
+
+  <section class="section" id="komik">
+    <h2>Jelajahi Komik</h2>
+    <div class="empty">
+      <div style="font-size:35px">📚</div>
+      <strong>Belum ada komik</strong>
+      <br>
+      Karya pertama akan hadir dari para kreator.
+    </div>
+  </section>
+
+  <section class="section" id="kreator">
+    <h2>Untuk Para Kreator</h2>
+    <div class="empty">
+      Punya cerita untuk dibagikan?
+      <br>
+      Menjamu Istana membuka kesempatan bagi
+      kreator untuk menerbitkan karya mereka.
+      <div class="actions">
+        <a class="btn" href="mailto:scorch761@gmail.com">
+          Hubungi Pengelola
+        </a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  © 2026 Menjamu Istana. Semua hak cipta dilindungi.
+</footer>
+
+</body>
+  </html>
+  
